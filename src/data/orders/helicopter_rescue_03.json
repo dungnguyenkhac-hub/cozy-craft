@@ -1,0 +1,3132 @@
+{
+ "schemaVersion": 1,
+ "orderId": "helicopter_rescue_03",
+ "productId": "helicopter_basic",
+ "title": "Rescue Helicopter",
+ "index": 3,
+ "customer": {
+  "name": "Rosa",
+  "request": "A red & cream rescue helicopter with a lifebuoy badge. Make the rotor spin!",
+  "avatar": {
+   "skin": "#E8B48F",
+   "hair": "#A8452E",
+   "shirt": "#C9483F",
+   "hairStyle": "short"
+  }
+ },
+ "rewardCoins": 180,
+ "nestGap": 0,
+ "sheets": [
+  {
+   "id": "S1",
+   "label": "Cabin & tail sheet",
+   "width": 280,
+   "height": 150,
+   "material": "cardboard"
+  },
+  {
+   "id": "S2",
+   "label": "Rotor & skid sheet",
+   "width": 240,
+   "height": 130,
+   "material": "cardboard"
+  }
+ ],
+ "extras": [
+  {
+   "id": "x_paper_cream",
+   "kind": "paper",
+   "label": "Checked band paper",
+   "color": "#F1E3C4"
+  },
+  {
+   "id": "x_sticker",
+   "kind": "paper",
+   "label": "Lifebuoy stickers",
+   "color": "#FFFFFF"
+  },
+  {
+   "id": "x_axle_main",
+   "kind": "wood",
+   "label": "Rotor axle",
+   "color": "#C08A55"
+  },
+  {
+   "id": "x_axle_tail",
+   "kind": "wood",
+   "label": "Tail axle",
+   "color": "#C08A55"
+  }
+ ],
+ "parts": [
+  {
+   "id": "floor",
+   "shapeId": "heli_floor",
+   "label": "Cabin floor",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     80,
+     0
+    ],
+    [
+     80,
+     46
+    ],
+    [
+     0,
+     46
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0.002,
+     0.002,
+     -0.023
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "anchor": true
+  },
+  {
+   "id": "rear",
+   "shapeId": "heli_rear",
+   "label": "Cabin rear",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     46,
+     44
+    ],
+    [
+     0,
+     44
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0.002,
+     0.002,
+     -0.023
+    ],
+    "quaternion": [
+     0,
+     -0.707107,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "windshield",
+   "shapeId": "heli_windshield",
+   "label": "Windshield frame",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     46,
+     53.666
+    ],
+    [
+     0,
+     53.666
+    ]
+   ],
+   "holes": [
+    {
+     "id": "window",
+     "kind": "window",
+     "contour": [
+      [
+       7,
+       8
+      ],
+      [
+       39,
+       8
+      ],
+      [
+       39,
+       45.665631459994955
+      ],
+      [
+       7,
+       45.665631459994955
+      ]
+     ]
+    }
+   ],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0.084,
+     0,
+     -0.023
+    ],
+    "quaternion": [
+     0.16246,
+     -0.688191,
+     0.16246,
+     0.688191
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "roof",
+   "shapeId": "heli_roof",
+   "label": "Cabin roof",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     58,
+     0
+    ],
+    [
+     58,
+     46
+    ],
+    [
+     0,
+     46
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0.002,
+     0.048,
+     -0.023
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "side_l",
+   "shapeId": "heli_side_l",
+   "label": "Cabin left",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     84,
+     0
+    ],
+    [
+     60,
+     48
+    ],
+    [
+     0,
+     48
+    ]
+   ],
+   "holes": [
+    {
+     "id": "window",
+     "kind": "window",
+     "contour": [
+      [
+       30,
+       20
+      ],
+      [
+       52,
+       20
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       30,
+       36
+      ]
+     ]
+    }
+   ],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0.023
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "side_r",
+   "shapeId": "heli_side_r",
+   "label": "Cabin right",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     84,
+     0
+    ],
+    [
+     60,
+     48
+    ],
+    [
+     0,
+     48
+    ]
+   ],
+   "holes": [
+    {
+     "id": "window",
+     "kind": "window",
+     "contour": [
+      [
+       30,
+       20
+      ],
+      [
+       52,
+       20
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       30,
+       36
+      ]
+     ]
+    }
+   ],
+   "thickness": 2,
+   "group": "cabin",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     -0.025
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "boom_b",
+   "shapeId": "boom_tb",
+   "label": "Boom bottom",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90,
+     10
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.09,
+     -0.005,
+     -0.005
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "anchor": true
+  },
+  {
+   "id": "boom_l",
+   "shapeId": "boom_side",
+   "label": "Boom left",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90,
+     14
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.09,
+     -0.007,
+     0.005
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "boom_r",
+   "shapeId": "boom_side",
+   "label": "Boom right",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90,
+     14
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.09,
+     -0.007,
+     -0.007
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "boom_t",
+   "shapeId": "boom_tb",
+   "label": "Boom top",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90,
+     10
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.09,
+     0.007,
+     -0.005
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "fin",
+   "shapeId": "tail_fin",
+   "label": "Tail fin",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     0,
+     30
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.09,
+     0.007,
+     -0.001
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "stab",
+   "shapeId": "tail_stab",
+   "label": "Stabilizer",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     -26
+    ],
+    [
+     12,
+     -26
+    ],
+    [
+     18,
+     -8
+    ],
+    [
+     18,
+     8
+    ],
+    [
+     12,
+     26
+    ],
+    [
+     0,
+     26
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.088,
+     -0.007,
+     0
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "hub_a",
+   "shapeId": "hub_disc",
+   "label": "Hub disc A",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     10,
+     0
+    ],
+    [
+     9.749,
+     2.225
+    ],
+    [
+     9.01,
+     4.339
+    ],
+    [
+     7.818,
+     6.235
+    ],
+    [
+     6.235,
+     7.818
+    ],
+    [
+     4.339,
+     9.01
+    ],
+    [
+     2.225,
+     9.749
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     -2.225,
+     9.749
+    ],
+    [
+     -4.339,
+     9.01
+    ],
+    [
+     -6.235,
+     7.818
+    ],
+    [
+     -7.818,
+     6.235
+    ],
+    [
+     -9.01,
+     4.339
+    ],
+    [
+     -9.749,
+     2.225
+    ],
+    [
+     -10,
+     0
+    ],
+    [
+     -9.749,
+     -2.225
+    ],
+    [
+     -9.01,
+     -4.339
+    ],
+    [
+     -7.818,
+     -6.235
+    ],
+    [
+     -6.235,
+     -7.818
+    ],
+    [
+     -4.339,
+     -9.01
+    ],
+    [
+     -2.225,
+     -9.749
+    ],
+    [
+     0,
+     -10
+    ],
+    [
+     2.225,
+     -9.749
+    ],
+    [
+     4.339,
+     -9.01
+    ],
+    [
+     6.235,
+     -7.818
+    ],
+    [
+     7.818,
+     -6.235
+    ],
+    [
+     9.01,
+     -4.339
+    ],
+    [
+     9.749,
+     -2.225
+    ]
+   ],
+   "holes": [
+    {
+     "id": "hub",
+     "kind": "punch",
+     "contour": [
+      [
+       2.2,
+       0
+      ],
+      [
+       1.905,
+       1.1
+      ],
+      [
+       1.1,
+       1.905
+      ],
+      [
+       0,
+       2.2
+      ],
+      [
+       -1.1,
+       1.905
+      ],
+      [
+       -1.905,
+       1.1
+      ],
+      [
+       -2.2,
+       0
+      ],
+      [
+       -1.905,
+       -1.1
+      ],
+      [
+       -1.1,
+       -1.905
+      ],
+      [
+       0,
+       -2.2
+      ],
+      [
+       1.1,
+       -1.905
+      ],
+      [
+       1.905,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "anchor": true
+  },
+  {
+   "id": "hub_b",
+   "shapeId": "hub_disc",
+   "label": "Hub disc B",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     10,
+     0
+    ],
+    [
+     9.749,
+     2.225
+    ],
+    [
+     9.01,
+     4.339
+    ],
+    [
+     7.818,
+     6.235
+    ],
+    [
+     6.235,
+     7.818
+    ],
+    [
+     4.339,
+     9.01
+    ],
+    [
+     2.225,
+     9.749
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     -2.225,
+     9.749
+    ],
+    [
+     -4.339,
+     9.01
+    ],
+    [
+     -6.235,
+     7.818
+    ],
+    [
+     -7.818,
+     6.235
+    ],
+    [
+     -9.01,
+     4.339
+    ],
+    [
+     -9.749,
+     2.225
+    ],
+    [
+     -10,
+     0
+    ],
+    [
+     -9.749,
+     -2.225
+    ],
+    [
+     -9.01,
+     -4.339
+    ],
+    [
+     -7.818,
+     -6.235
+    ],
+    [
+     -6.235,
+     -7.818
+    ],
+    [
+     -4.339,
+     -9.01
+    ],
+    [
+     -2.225,
+     -9.749
+    ],
+    [
+     0,
+     -10
+    ],
+    [
+     2.225,
+     -9.749
+    ],
+    [
+     4.339,
+     -9.01
+    ],
+    [
+     6.235,
+     -7.818
+    ],
+    [
+     7.818,
+     -6.235
+    ],
+    [
+     9.01,
+     -4.339
+    ],
+    [
+     9.749,
+     -2.225
+    ]
+   ],
+   "holes": [
+    {
+     "id": "hub",
+     "kind": "punch",
+     "contour": [
+      [
+       2.2,
+       0
+      ],
+      [
+       1.905,
+       1.1
+      ],
+      [
+       1.1,
+       1.905
+      ],
+      [
+       0,
+       2.2
+      ],
+      [
+       -1.1,
+       1.905
+      ],
+      [
+       -1.905,
+       1.1
+      ],
+      [
+       -2.2,
+       0
+      ],
+      [
+       -1.905,
+       -1.1
+      ],
+      [
+       -1.1,
+       -1.905
+      ],
+      [
+       0,
+       -2.2
+      ],
+      [
+       1.1,
+       -1.905
+      ],
+      [
+       1.905,
+       -1.1
+      ]
+     ]
+    }
+   ],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0.002,
+     0
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "blade_1",
+   "shapeId": "rotor_blade",
+   "label": "Rotor blade 1",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     -5
+    ],
+    [
+     64,
+     -5
+    ],
+    [
+     70,
+     -2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     64,
+     5
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0.006,
+     0.004,
+     0
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "blade_2",
+   "shapeId": "rotor_blade",
+   "label": "Rotor blade 2",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     -5
+    ],
+    [
+     64,
+     -5
+    ],
+    [
+     70,
+     -2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     64,
+     5
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0.004,
+     -0.006
+    ],
+    "quaternion": [
+     0.5,
+     0.5,
+     -0.5,
+     0.5
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "blade_3",
+   "shapeId": "rotor_blade",
+   "label": "Rotor blade 3",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     -5
+    ],
+    [
+     64,
+     -5
+    ],
+    [
+     70,
+     -2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     64,
+     5
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.006,
+     0.004,
+     0
+    ],
+    "quaternion": [
+     0,
+     -0.707107,
+     0.707107,
+     0
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "blade_4",
+   "shapeId": "rotor_blade",
+   "label": "Rotor blade 4",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     -5
+    ],
+    [
+     64,
+     -5
+    ],
+    [
+     70,
+     -2
+    ],
+    [
+     70,
+     2
+    ],
+    [
+     64,
+     5
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0.004,
+     0.006
+    ],
+    "quaternion": [
+     0.5,
+     -0.5,
+     0.5,
+     0.5
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "tail_strip_h",
+   "shapeId": "tail_strip",
+   "label": "Tail rotor strip",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     -15,
+     -2.5
+    ],
+    [
+     15,
+     -2.5
+    ],
+    [
+     15,
+     2.5
+    ],
+    [
+     -15,
+     2.5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail_rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "tail_strip_v",
+   "shapeId": "tail_strip",
+   "label": "Tail rotor strip",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     -15,
+     -2.5
+    ],
+    [
+     15,
+     -2.5
+    ],
+    [
+     15,
+     2.5
+    ],
+    [
+     -15,
+     2.5
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "tail_rotor",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0.002
+    ],
+    "quaternion": [
+     0,
+     0,
+     0.707107,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "skid_l",
+   "shapeId": "skid",
+   "label": "Left skid",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     96,
+     12
+    ],
+    [
+     88,
+     6
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "root",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.01,
+     0,
+     0.021
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "skid_r",
+   "shapeId": "skid",
+   "label": "Right skid",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     100,
+     10
+    ],
+    [
+     96,
+     12
+    ],
+    [
+     88,
+     6
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "root",
+   "nested": true,
+   "target": {
+    "position": [
+     -0.01,
+     0,
+     -0.023
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "support_f",
+   "shapeId": "support",
+   "label": "Front cross support",
+   "material": "thin",
+   "color": "#D8B98A",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     54.87
+    ],
+    [
+     0,
+     54.87
+    ]
+   ],
+   "holes": [],
+   "thickness": 1.5,
+   "group": "root",
+   "nested": true,
+   "target": {
+    "position": [
+     0.059,
+     0.006,
+     -0.022
+    ],
+    "quaternion": [
+     0.285483,
+     0,
+     0,
+     0.958384
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "fold": {
+    "mode": "simultaneous",
+    "panels": [
+     {
+      "id": "seg0",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        6.858711
+       ],
+       [
+        0,
+        6.858711
+       ]
+      ],
+      "parent": null
+     },
+     {
+      "id": "seg1",
+      "polygon": [
+       [
+        0,
+        6.858711
+       ],
+       [
+        6,
+        6.858711
+       ],
+       [
+        6,
+        13.717422
+       ],
+       [
+        0,
+        13.717422
+       ]
+      ],
+      "parent": "seg0",
+      "hinge": {
+       "a": [
+        0,
+        6.8587112251135025
+       ],
+       "b": [
+        6,
+        6.8587112251135025
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg2",
+      "polygon": [
+       [
+        0,
+        13.717422
+       ],
+       [
+        6,
+        13.717422
+       ],
+       [
+        6,
+        20.576134
+       ],
+       [
+        0,
+        20.576134
+       ]
+      ],
+      "parent": "seg1",
+      "hinge": {
+       "a": [
+        0,
+        13.717422450227005
+       ],
+       "b": [
+        6,
+        13.717422450227005
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg3",
+      "polygon": [
+       [
+        0,
+        20.576134
+       ],
+       [
+        6,
+        20.576134
+       ],
+       [
+        6,
+        27.434845
+       ],
+       [
+        0,
+        27.434845
+       ]
+      ],
+      "parent": "seg2",
+      "hinge": {
+       "a": [
+        0,
+        20.576133675340508
+       ],
+       "b": [
+        6,
+        20.576133675340508
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg4",
+      "polygon": [
+       [
+        0,
+        27.434845
+       ],
+       [
+        6,
+        27.434845
+       ],
+       [
+        6,
+        34.293556
+       ],
+       [
+        0,
+        34.293556
+       ]
+      ],
+      "parent": "seg3",
+      "hinge": {
+       "a": [
+        0,
+        27.43484490045401
+       ],
+       "b": [
+        6,
+        27.43484490045401
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg5",
+      "polygon": [
+       [
+        0,
+        34.293556
+       ],
+       [
+        6,
+        34.293556
+       ],
+       [
+        6,
+        41.152267
+       ],
+       [
+        0,
+        41.152267
+       ]
+      ],
+      "parent": "seg4",
+      "hinge": {
+       "a": [
+        0,
+        34.29355612556751
+       ],
+       "b": [
+        6,
+        34.29355612556751
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg6",
+      "polygon": [
+       [
+        0,
+        41.152267
+       ],
+       [
+        6,
+        41.152267
+       ],
+       [
+        6,
+        48.010979
+       ],
+       [
+        0,
+        48.010979
+       ]
+      ],
+      "parent": "seg5",
+      "hinge": {
+       "a": [
+        0,
+        41.152267350681015
+       ],
+       "b": [
+        6,
+        41.152267350681015
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg7",
+      "polygon": [
+       [
+        0,
+        48.010979
+       ],
+       [
+        6,
+        48.010979
+       ],
+       [
+        6,
+        54.86969
+       ],
+       [
+        0,
+        54.86969
+       ]
+      ],
+      "parent": "seg6",
+      "hinge": {
+       "a": [
+        0,
+        48.01097857579452
+       ],
+       "b": [
+        6,
+        48.01097857579452
+       ]
+      },
+      "angleDeg": 16.235596
+     }
+    ]
+   }
+  },
+  {
+   "id": "support_r",
+   "shapeId": "support",
+   "label": "Rear cross support",
+   "material": "thin",
+   "color": "#D8B98A",
+   "contour": [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     54.87
+    ],
+    [
+     0,
+     54.87
+    ]
+   ],
+   "holes": [],
+   "thickness": 1.5,
+   "group": "root",
+   "nested": true,
+   "target": {
+    "position": [
+     0.015,
+     0.006,
+     -0.022
+    ],
+    "quaternion": [
+     0.285483,
+     0,
+     0,
+     0.958384
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "fold": {
+    "mode": "simultaneous",
+    "panels": [
+     {
+      "id": "seg0",
+      "polygon": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        6.858711
+       ],
+       [
+        0,
+        6.858711
+       ]
+      ],
+      "parent": null
+     },
+     {
+      "id": "seg1",
+      "polygon": [
+       [
+        0,
+        6.858711
+       ],
+       [
+        6,
+        6.858711
+       ],
+       [
+        6,
+        13.717422
+       ],
+       [
+        0,
+        13.717422
+       ]
+      ],
+      "parent": "seg0",
+      "hinge": {
+       "a": [
+        0,
+        6.8587112251135025
+       ],
+       "b": [
+        6,
+        6.8587112251135025
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg2",
+      "polygon": [
+       [
+        0,
+        13.717422
+       ],
+       [
+        6,
+        13.717422
+       ],
+       [
+        6,
+        20.576134
+       ],
+       [
+        0,
+        20.576134
+       ]
+      ],
+      "parent": "seg1",
+      "hinge": {
+       "a": [
+        0,
+        13.717422450227005
+       ],
+       "b": [
+        6,
+        13.717422450227005
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg3",
+      "polygon": [
+       [
+        0,
+        20.576134
+       ],
+       [
+        6,
+        20.576134
+       ],
+       [
+        6,
+        27.434845
+       ],
+       [
+        0,
+        27.434845
+       ]
+      ],
+      "parent": "seg2",
+      "hinge": {
+       "a": [
+        0,
+        20.576133675340508
+       ],
+       "b": [
+        6,
+        20.576133675340508
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg4",
+      "polygon": [
+       [
+        0,
+        27.434845
+       ],
+       [
+        6,
+        27.434845
+       ],
+       [
+        6,
+        34.293556
+       ],
+       [
+        0,
+        34.293556
+       ]
+      ],
+      "parent": "seg3",
+      "hinge": {
+       "a": [
+        0,
+        27.43484490045401
+       ],
+       "b": [
+        6,
+        27.43484490045401
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg5",
+      "polygon": [
+       [
+        0,
+        34.293556
+       ],
+       [
+        6,
+        34.293556
+       ],
+       [
+        6,
+        41.152267
+       ],
+       [
+        0,
+        41.152267
+       ]
+      ],
+      "parent": "seg4",
+      "hinge": {
+       "a": [
+        0,
+        34.29355612556751
+       ],
+       "b": [
+        6,
+        34.29355612556751
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg6",
+      "polygon": [
+       [
+        0,
+        41.152267
+       ],
+       [
+        6,
+        41.152267
+       ],
+       [
+        6,
+        48.010979
+       ],
+       [
+        0,
+        48.010979
+       ]
+      ],
+      "parent": "seg5",
+      "hinge": {
+       "a": [
+        0,
+        41.152267350681015
+       ],
+       "b": [
+        6,
+        41.152267350681015
+       ]
+      },
+      "angleDeg": 16.235596
+     },
+     {
+      "id": "seg7",
+      "polygon": [
+       [
+        0,
+        48.010979
+       ],
+       [
+        6,
+        48.010979
+       ],
+       [
+        6,
+        54.86969
+       ],
+       [
+        0,
+        54.86969
+       ]
+      ],
+      "parent": "seg6",
+      "hinge": {
+       "a": [
+        0,
+        48.01097857579452
+       ],
+       "b": [
+        6,
+        48.01097857579452
+       ]
+      },
+      "angleDeg": 16.235596
+     }
+    ]
+   }
+  },
+  {
+   "id": "axle_main",
+   "shapeId": "stick_20",
+   "label": "Main rotor axle",
+   "material": "wood",
+   "color": "#C08A55",
+   "contour": [
+    [
+     2,
+     0
+    ],
+    [
+     1.732,
+     1
+    ],
+    [
+     1,
+     1.732
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     -1,
+     1.732
+    ],
+    [
+     -1.732,
+     1
+    ],
+    [
+     -2,
+     0
+    ],
+    [
+     -1.732,
+     -1
+    ],
+    [
+     -1,
+     -1.732
+    ],
+    [
+     0,
+     -2
+    ],
+    [
+     1,
+     -1.732
+    ],
+    [
+     1.732,
+     -1
+    ]
+   ],
+   "holes": [],
+   "thickness": 20,
+   "group": "root",
+   "nested": false,
+   "stick": {
+    "radius": 2,
+    "length": 20
+   },
+   "target": {
+    "position": [
+     0.03,
+     0.066,
+     0
+    ],
+    "quaternion": [
+     -0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "tail_axle",
+   "shapeId": "stick_12",
+   "label": "Tail rotor axle",
+   "material": "wood",
+   "color": "#C08A55",
+   "contour": [
+    [
+     1.5,
+     0
+    ],
+    [
+     1.299,
+     0.75
+    ],
+    [
+     0.75,
+     1.299
+    ],
+    [
+     0,
+     1.5
+    ],
+    [
+     -0.75,
+     1.299
+    ],
+    [
+     -1.299,
+     0.75
+    ],
+    [
+     -1.5,
+     0
+    ],
+    [
+     -1.299,
+     -0.75
+    ],
+    [
+     -0.75,
+     -1.299
+    ],
+    [
+     0,
+     -1.5
+    ],
+    [
+     0.75,
+     -1.299
+    ],
+    [
+     1.299,
+     -0.75
+    ]
+   ],
+   "holes": [],
+   "thickness": 12,
+   "group": "root",
+   "nested": false,
+   "stick": {
+    "radius": 1.5,
+    "length": 12
+   },
+   "target": {
+    "position": [
+     -0.082,
+     0.082,
+     -0.003
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "cabin",
+   "label": "Cabin",
+   "transform": {
+    "position": [
+     0,
+     0.02,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "tail",
+   "label": "Tail boom",
+   "transform": {
+    "position": [
+     0,
+     0.054,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "rotor",
+   "label": "Main rotor",
+   "transform": {
+    "position": [
+     0.03,
+     0.08,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "spin": {
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "kind": "rotor"
+   }
+  },
+  {
+   "id": "tail_rotor",
+   "label": "Tail rotor",
+   "transform": {
+    "position": [
+     -0.082,
+     0.082,
+     0.0015
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "inline": true,
+   "spin": {
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "kind": "rotor"
+   }
+  },
+  {
+   "id": "root",
+   "label": "Frame",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "inline": true
+  }
+ ],
+ "nestSolution": [
+  {
+   "partId": "side_l",
+   "sheetId": "S1",
+   "x": 5,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "side_r",
+   "sheetId": "S1",
+   "x": 93,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "floor",
+   "sheetId": "S1",
+   "x": 181,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "roof",
+   "sheetId": "S1",
+   "x": 5,
+   "y": 57,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "windshield",
+   "sheetId": "S1",
+   "x": 67,
+   "y": 57,
+   "rotationDeg": 90
+  },
+  {
+   "partId": "rear",
+   "sheetId": "S1",
+   "x": 124.666,
+   "y": 57,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "fin",
+   "sheetId": "S1",
+   "x": 174.666,
+   "y": 57,
+   "rotationDeg": 90
+  },
+  {
+   "partId": "stab",
+   "sheetId": "S1",
+   "x": 208.666,
+   "y": 57,
+   "rotationDeg": 90
+  },
+  {
+   "partId": "boom_l",
+   "sheetId": "S1",
+   "x": 5,
+   "y": 107,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "boom_r",
+   "sheetId": "S1",
+   "x": 99,
+   "y": 107,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "boom_b",
+   "sheetId": "S1",
+   "x": 5,
+   "y": 125,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "boom_t",
+   "sheetId": "S1",
+   "x": 99,
+   "y": 125,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "hub_a",
+   "sheetId": "S2",
+   "x": 5,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "hub_b",
+   "sheetId": "S2",
+   "x": 29,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "skid_l",
+   "sheetId": "S2",
+   "x": 53,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "skid_r",
+   "sheetId": "S2",
+   "x": 5,
+   "y": 29,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "blade_1",
+   "sheetId": "S2",
+   "x": 109,
+   "y": 29,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "blade_2",
+   "sheetId": "S2",
+   "x": 5,
+   "y": 45,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "blade_3",
+   "sheetId": "S2",
+   "x": 79,
+   "y": 45,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "blade_4",
+   "sheetId": "S2",
+   "x": 153,
+   "y": 45,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "support_f",
+   "sheetId": "S2",
+   "x": 5,
+   "y": 59,
+   "rotationDeg": 90
+  },
+  {
+   "partId": "support_r",
+   "sheetId": "S2",
+   "x": 63.87,
+   "y": 59,
+   "rotationDeg": 90
+  },
+  {
+   "partId": "tail_strip_h",
+   "sheetId": "S2",
+   "x": 122.74,
+   "y": 59,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "tail_strip_v",
+   "sheetId": "S2",
+   "x": 156.74,
+   "y": 59,
+   "rotationDeg": 0
+  }
+ ],
+ "steps": [
+  {
+   "id": "s01_nest",
+   "type": "nest",
+   "title": "Arrange cabin & tail panels",
+   "sheetIds": [
+    "S1"
+   ],
+   "partIds": [
+    "floor",
+    "rear",
+    "windshield",
+    "roof",
+    "side_l",
+    "side_r",
+    "boom_b",
+    "boom_l",
+    "boom_r",
+    "boom_t",
+    "fin",
+    "stab"
+   ]
+  },
+  {
+   "id": "s02_cut",
+   "type": "cut",
+   "title": "Cut cabin & tail panels",
+   "sheetIds": [
+    "S1"
+   ],
+   "partIds": [
+    "floor",
+    "rear",
+    "windshield",
+    "roof",
+    "side_l",
+    "side_r",
+    "boom_b",
+    "boom_l",
+    "boom_r",
+    "boom_t",
+    "fin",
+    "stab"
+   ]
+  },
+  {
+   "id": "s03_punch",
+   "type": "punch",
+   "title": "Cut out the windows",
+   "partIds": [
+    "side_l",
+    "side_r",
+    "windshield"
+   ]
+  },
+  {
+   "id": "s04_assemble",
+   "type": "assemble",
+   "title": "Build the cabin",
+   "style": "assemble",
+   "containers": [
+    "cabin"
+   ],
+   "anchors": [
+    "p:floor"
+   ],
+   "items": [
+    {
+     "ref": "p:rear",
+     "deps": []
+    },
+    {
+     "ref": "p:windshield",
+     "deps": []
+    },
+    {
+     "ref": "p:roof",
+     "deps": [
+      "p:rear",
+      "p:windshield"
+     ]
+    },
+    {
+     "ref": "p:side_l",
+     "deps": [
+      "p:roof"
+     ]
+    },
+    {
+     "ref": "p:side_r",
+     "deps": [
+      "p:roof"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_glue",
+   "type": "glue",
+   "title": "Glue the cabin seams",
+   "view": "g:cabin",
+   "paths": [
+    {
+     "id": "roof_l",
+     "points": [
+      [
+       0.004,
+       0.048,
+       0.025
+      ],
+      [
+       0.058,
+       0.048,
+       0.025
+      ]
+     ]
+    },
+    {
+     "id": "ws_l",
+     "points": [
+      [
+       0.083,
+       0.002,
+       0.025
+      ],
+      [
+       0.061,
+       0.046,
+       0.025
+      ]
+     ]
+    },
+    {
+     "id": "roof_r",
+     "points": [
+      [
+       0.004,
+       0.048,
+       -0.025
+      ],
+      [
+       0.058,
+       0.048,
+       -0.025
+      ]
+     ]
+    },
+    {
+     "id": "ws_r",
+     "points": [
+      [
+       0.083,
+       0.002,
+       -0.025
+      ],
+      [
+       0.061,
+       0.046,
+       -0.025
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06_paint",
+   "type": "paint",
+   "title": "Paint the cabin red",
+   "view": "g:cabin",
+   "zoneIds": [
+    "cabin_red"
+   ]
+  },
+  {
+   "id": "s07_skin",
+   "type": "skin",
+   "title": "Wrap the checked rescue band",
+   "view": "g:cabin",
+   "skinIds": [
+    "band_l",
+    "band_r"
+   ]
+  },
+  {
+   "id": "s08_decal",
+   "type": "decal",
+   "title": "Stick on the lifebuoy badges",
+   "view": "g:cabin",
+   "decalIds": [
+    "badge_l",
+    "badge_r"
+   ]
+  },
+  {
+   "id": "s09_assemble",
+   "type": "assemble",
+   "title": "Build the tail boom",
+   "style": "assemble",
+   "containers": [
+    "tail"
+   ],
+   "anchors": [
+    "p:boom_b"
+   ],
+   "items": [
+    {
+     "ref": "p:boom_l",
+     "deps": []
+    },
+    {
+     "ref": "p:boom_r",
+     "deps": []
+    },
+    {
+     "ref": "p:boom_t",
+     "deps": [
+      "p:boom_l",
+      "p:boom_r"
+     ]
+    },
+    {
+     "ref": "p:fin",
+     "deps": [
+      "p:boom_t"
+     ]
+    },
+    {
+     "ref": "p:stab",
+     "deps": []
+    }
+   ]
+  },
+  {
+   "id": "s10_paint",
+   "type": "paint",
+   "title": "Paint the tail cream",
+   "view": "g:tail",
+   "zoneIds": [
+    "tail_cream"
+   ]
+  },
+  {
+   "id": "s11_nest",
+   "type": "nest",
+   "title": "Arrange rotor, skid & support parts",
+   "sheetIds": [
+    "S2"
+   ],
+   "partIds": [
+    "hub_a",
+    "hub_b",
+    "blade_1",
+    "blade_2",
+    "blade_3",
+    "blade_4",
+    "tail_strip_h",
+    "tail_strip_v",
+    "skid_l",
+    "skid_r",
+    "support_f",
+    "support_r"
+   ]
+  },
+  {
+   "id": "s12_cut",
+   "type": "cut",
+   "title": "Cut rotor, skid & support parts",
+   "sheetIds": [
+    "S2"
+   ],
+   "partIds": [
+    "hub_a",
+    "hub_b",
+    "blade_1",
+    "blade_2",
+    "blade_3",
+    "blade_4",
+    "tail_strip_h",
+    "tail_strip_v",
+    "skid_l",
+    "skid_r",
+    "support_f",
+    "support_r"
+   ]
+  },
+  {
+   "id": "s13_punch",
+   "type": "punch",
+   "title": "Punch the hub holes",
+   "partIds": [
+    "hub_a",
+    "hub_b"
+   ]
+  },
+  {
+   "id": "s14_fold",
+   "type": "fold",
+   "title": "Bend the cross supports",
+   "partIds": [
+    "support_f",
+    "support_r"
+   ]
+  },
+  {
+   "id": "s15_assemble",
+   "type": "assemble",
+   "title": "Stack the rotor hub",
+   "style": "stack",
+   "containers": [
+    "rotor"
+   ],
+   "anchors": [
+    "p:hub_a"
+   ],
+   "items": [
+    {
+     "ref": "p:hub_b",
+     "deps": []
+    }
+   ]
+  },
+  {
+   "id": "s16_assemble",
+   "type": "assemble",
+   "title": "Attach the rotor blades",
+   "style": "assemble",
+   "containers": [
+    "rotor"
+   ],
+   "anchors": [],
+   "items": [
+    {
+     "ref": "p:blade_1",
+     "deps": [
+      "p:hub_b"
+     ]
+    },
+    {
+     "ref": "p:blade_2",
+     "deps": [
+      "p:hub_b"
+     ]
+    },
+    {
+     "ref": "p:blade_3",
+     "deps": [
+      "p:hub_b"
+     ]
+    },
+    {
+     "ref": "p:blade_4",
+     "deps": [
+      "p:hub_b"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17_assemble",
+   "type": "assemble",
+   "title": "Final assembly",
+   "style": "assemble",
+   "containers": [
+    "product"
+   ],
+   "anchors": [
+    "g:cabin"
+   ],
+   "items": [
+    {
+     "ref": "g:tail",
+     "deps": []
+    },
+    {
+     "ref": "p:support_f",
+     "deps": []
+    },
+    {
+     "ref": "p:support_r",
+     "deps": []
+    },
+    {
+     "ref": "p:skid_l",
+     "deps": [
+      "p:support_f",
+      "p:support_r"
+     ]
+    },
+    {
+     "ref": "p:skid_r",
+     "deps": [
+      "p:support_f",
+      "p:support_r"
+     ]
+    },
+    {
+     "ref": "p:axle_main",
+     "deps": []
+    },
+    {
+     "ref": "g:rotor",
+     "deps": [
+      "p:axle_main"
+     ]
+    },
+    {
+     "ref": "p:tail_axle",
+     "deps": [
+      "g:tail"
+     ]
+    },
+    {
+     "ref": "p:tail_strip_h",
+     "deps": [
+      "p:tail_axle"
+     ]
+    },
+    {
+     "ref": "p:tail_strip_v",
+     "deps": [
+      "p:tail_strip_h"
+     ]
+    }
+   ]
+  }
+ ],
+ "decorationZones": [
+  {
+   "id": "cabin_red",
+   "label": "Cabin",
+   "partIds": [
+    "side_l",
+    "side_r",
+    "roof",
+    "rear",
+    "windshield"
+   ],
+   "color": "#C9483F",
+   "method": "brush"
+  },
+  {
+   "id": "tail_cream",
+   "label": "Tail",
+   "partIds": [
+    "boom_l",
+    "boom_r",
+    "boom_t",
+    "fin",
+    "stab"
+   ],
+   "color": "#F1E3C4",
+   "method": "brush"
+  }
+ ],
+ "skins": [
+  {
+   "id": "band_l",
+   "label": "Left band",
+   "partId": "side_l",
+   "face": "front",
+   "rect": [
+    4,
+    5,
+    66,
+    10
+   ],
+   "color": "#F1E3C4",
+   "pattern": "checks",
+   "patternColor": "#3A3F4A"
+  },
+  {
+   "id": "band_r",
+   "label": "Right band",
+   "partId": "side_r",
+   "face": "back",
+   "rect": [
+    4,
+    5,
+    66,
+    10
+   ],
+   "color": "#F1E3C4",
+   "pattern": "checks",
+   "patternColor": "#3A3F4A"
+  }
+ ],
+ "decals": [
+  {
+   "id": "badge_l",
+   "label": "Lifebuoy badge",
+   "partId": "side_l",
+   "face": "front",
+   "center": [
+    15,
+    30
+   ],
+   "size": 18,
+   "icon": "lifebuoy",
+   "color": "#FFFFFF"
+  },
+  {
+   "id": "badge_r",
+   "label": "Lifebuoy badge",
+   "partId": "side_r",
+   "face": "back",
+   "center": [
+    15,
+    30
+   ],
+   "size": 18,
+   "icon": "lifebuoy",
+   "color": "#FFFFFF"
+  }
+ ],
+ "reveal": {
+  "gesture": "spin",
+  "spinGroups": [
+   "rotor",
+   "tail_rotor"
+  ],
+  "wheelGroups": [],
+  "wheelRadius": 0
+ },
+ "palette": [
+  "#C9483F",
+  "#F1E3C4",
+  "#3A3F4A",
+  "#7FA7D9"
+ ]
+}

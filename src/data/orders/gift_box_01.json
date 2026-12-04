@@ -1,0 +1,757 @@
+{
+ "schemaVersion": 1,
+ "orderId": "gift_box_01",
+ "productId": "gift_box",
+ "title": "Pastel Gift Box",
+ "index": 1,
+ "customer": {
+  "name": "Mia",
+  "request": "A little pastel-pink gift box with a golden star on the lid, please!",
+  "avatar": {
+   "skin": "#F2C9A5",
+   "hair": "#5A3A2E",
+   "shirt": "#9DB8E8",
+   "hairStyle": "bun"
+  }
+ },
+ "rewardCoins": 60,
+ "nestGap": 0,
+ "sheets": [
+  {
+   "id": "S1",
+   "label": "Cardboard A",
+   "width": 260,
+   "height": 170,
+   "material": "cardboard"
+  }
+ ],
+ "extras": [
+  {
+   "id": "x_sticker",
+   "kind": "paper",
+   "label": "Star sticker",
+   "color": "#F5C542"
+  }
+ ],
+ "parts": [
+  {
+   "id": "box_net",
+   "shapeId": "box_net",
+   "label": "Box body",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     -30,
+     -70
+    ],
+    [
+     30,
+     -70
+    ],
+    [
+     30,
+     -30
+    ],
+    [
+     70,
+     -30
+    ],
+    [
+     70,
+     30
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     30,
+     70
+    ],
+    [
+     -30,
+     70
+    ],
+    [
+     -30,
+     30
+    ],
+    [
+     -70,
+     30
+    ],
+    [
+     -70,
+     -30
+    ],
+    [
+     -30,
+     -30
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "box",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     -0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "fold": {
+    "mode": "sequential",
+    "panels": [
+     {
+      "id": "base",
+      "polygon": [
+       [
+        -30,
+        -30
+       ],
+       [
+        30,
+        -30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        -30,
+        30
+       ]
+      ],
+      "parent": null
+     },
+     {
+      "id": "front",
+      "polygon": [
+       [
+        -30,
+        -70
+       ],
+       [
+        30,
+        -70
+       ],
+       [
+        30,
+        -30
+       ],
+       [
+        -30,
+        -30
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        -30,
+        -30
+       ],
+       "b": [
+        30,
+        -30
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "right",
+      "polygon": [
+       [
+        30,
+        -30
+       ],
+       [
+        70,
+        -30
+       ],
+       [
+        70,
+        30
+       ],
+       [
+        30,
+        30
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        30,
+        -30
+       ],
+       "b": [
+        30,
+        30
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "back",
+      "polygon": [
+       [
+        -30,
+        30
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        30,
+        70
+       ],
+       [
+        -30,
+        70
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        30,
+        30
+       ],
+       "b": [
+        -30,
+        30
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "left",
+      "polygon": [
+       [
+        -70,
+        -30
+       ],
+       [
+        -30,
+        -30
+       ],
+       [
+        -30,
+        30
+       ],
+       [
+        -70,
+        30
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        -30,
+        30
+       ],
+       "b": [
+        -30,
+        -30
+       ]
+      },
+      "angleDeg": 90
+     }
+    ]
+   },
+   "anchor": true
+  },
+  {
+   "id": "lid_net",
+   "shapeId": "lid_net",
+   "label": "Lid",
+   "material": "cardboard",
+   "color": "#C9A36B",
+   "contour": [
+    [
+     -32,
+     -44
+    ],
+    [
+     32,
+     -44
+    ],
+    [
+     32,
+     -32
+    ],
+    [
+     44,
+     -32
+    ],
+    [
+     44,
+     32
+    ],
+    [
+     32,
+     32
+    ],
+    [
+     32,
+     44
+    ],
+    [
+     -32,
+     44
+    ],
+    [
+     -32,
+     32
+    ],
+    [
+     -44,
+     32
+    ],
+    [
+     -44,
+     -32
+    ],
+    [
+     -32,
+     -32
+    ]
+   ],
+   "holes": [],
+   "thickness": 2,
+   "group": "lid",
+   "nested": true,
+   "target": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     0.707107,
+     0,
+     0,
+     0.707107
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   },
+   "fold": {
+    "mode": "sequential",
+    "panels": [
+     {
+      "id": "base",
+      "polygon": [
+       [
+        -32,
+        -32
+       ],
+       [
+        32,
+        -32
+       ],
+       [
+        32,
+        32
+       ],
+       [
+        -32,
+        32
+       ]
+      ],
+      "parent": null
+     },
+     {
+      "id": "front",
+      "polygon": [
+       [
+        -32,
+        -44
+       ],
+       [
+        32,
+        -44
+       ],
+       [
+        32,
+        -32
+       ],
+       [
+        -32,
+        -32
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        -32,
+        -32
+       ],
+       "b": [
+        32,
+        -32
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "right",
+      "polygon": [
+       [
+        32,
+        -32
+       ],
+       [
+        44,
+        -32
+       ],
+       [
+        44,
+        32
+       ],
+       [
+        32,
+        32
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        32,
+        -32
+       ],
+       "b": [
+        32,
+        32
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "back",
+      "polygon": [
+       [
+        -32,
+        32
+       ],
+       [
+        32,
+        32
+       ],
+       [
+        32,
+        44
+       ],
+       [
+        -32,
+        44
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        32,
+        32
+       ],
+       "b": [
+        -32,
+        32
+       ]
+      },
+      "angleDeg": 90
+     },
+     {
+      "id": "left",
+      "polygon": [
+       [
+        -44,
+        -32
+       ],
+       [
+        -32,
+        -32
+       ],
+       [
+        -32,
+        32
+       ],
+       [
+        -44,
+        32
+       ]
+      ],
+      "parent": "base",
+      "hinge": {
+       "a": [
+        -32,
+        32
+       ],
+       "b": [
+        -32,
+        -32
+       ]
+      },
+      "angleDeg": 90
+     }
+    ]
+   },
+   "anchor": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "box",
+   "label": "Box",
+   "transform": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "lid",
+   "label": "Lid",
+   "transform": {
+    "position": [
+     0,
+     0.042,
+     0
+    ],
+    "quaternion": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "scale": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "nestSolution": [
+  {
+   "partId": "box_net",
+   "sheetId": "S1",
+   "x": 5,
+   "y": 5,
+   "rotationDeg": 0
+  },
+  {
+   "partId": "lid_net",
+   "sheetId": "S1",
+   "x": 149,
+   "y": 5,
+   "rotationDeg": 0
+  }
+ ],
+ "steps": [
+  {
+   "id": "s01_nest",
+   "type": "nest",
+   "title": "Arrange the box nets",
+   "sheetIds": [
+    "S1"
+   ],
+   "partIds": [
+    "box_net",
+    "lid_net"
+   ]
+  },
+  {
+   "id": "s02_cut",
+   "type": "cut",
+   "title": "Cut out the nets",
+   "sheetIds": [
+    "S1"
+   ],
+   "partIds": [
+    "box_net",
+    "lid_net"
+   ]
+  },
+  {
+   "id": "s03_fold",
+   "type": "fold",
+   "title": "Fold up the walls",
+   "partIds": [
+    "box_net",
+    "lid_net"
+   ]
+  },
+  {
+   "id": "s04_glue",
+   "type": "glue",
+   "title": "Glue the corners",
+   "view": "g:box",
+   "paths": [
+    {
+     "id": "seam_rf",
+     "points": [
+      [
+       0.03,
+       0.004,
+       0.03
+      ],
+      [
+       0.03,
+       0.038,
+       0.03
+      ]
+     ]
+    },
+    {
+     "id": "seam_lf",
+     "points": [
+      [
+       -0.03,
+       0.004,
+       0.03
+      ],
+      [
+       -0.03,
+       0.038,
+       0.03
+      ]
+     ]
+    },
+    {
+     "id": "seam_lb",
+     "points": [
+      [
+       -0.03,
+       0.004,
+       -0.03
+      ],
+      [
+       -0.03,
+       0.038,
+       -0.03
+      ]
+     ]
+    },
+    {
+     "id": "seam_rb",
+     "points": [
+      [
+       0.03,
+       0.004,
+       -0.03
+      ],
+      [
+       0.03,
+       0.038,
+       -0.03
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_paint",
+   "type": "paint",
+   "title": "Paint the box pink",
+   "view": "g:box",
+   "zoneIds": [
+    "box_pink"
+   ]
+  },
+  {
+   "id": "s06_decal",
+   "type": "decal",
+   "title": "Stick the star on the lid",
+   "view": "g:lid",
+   "decalIds": [
+    "star"
+   ]
+  },
+  {
+   "id": "s07_assemble",
+   "type": "assemble",
+   "title": "Put the lid on",
+   "style": "assemble",
+   "containers": [
+    "product"
+   ],
+   "anchors": [
+    "g:box"
+   ],
+   "items": [
+    {
+     "ref": "g:lid",
+     "deps": []
+    }
+   ]
+  }
+ ],
+ "decorationZones": [
+  {
+   "id": "box_pink",
+   "label": "Box walls",
+   "partIds": [
+    "box_net"
+   ],
+   "color": "#F3B6C8",
+   "method": "brush"
+  }
+ ],
+ "skins": [],
+ "decals": [
+  {
+   "id": "star",
+   "label": "Star",
+   "partId": "lid_net",
+   "panelId": "base",
+   "face": "back",
+   "center": [
+    0,
+    0
+   ],
+   "size": 36,
+   "icon": "star",
+   "color": "#F5C542"
+  }
+ ],
+ "reveal": {
+  "gesture": "lid",
+  "spinGroups": [],
+  "wheelGroups": [],
+  "wheelRadius": 0
+ },
+ "palette": [
+  "#F3B6C8",
+  "#A8D8C8",
+  "#9DB8E8",
+  "#F5C542"
+ ]
+}
